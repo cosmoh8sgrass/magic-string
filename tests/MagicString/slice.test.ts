@@ -346,6 +346,7 @@ describe('magicString', () => {
       assert.equal(s.toString(), 'ghabXfij')
       assert.equal(s.slice(4, 3), '')
       assert.throws(() => s.slice(3, 4), /slice start anchor/)
+      assert.throws(() => s.slice(3, 5), /slice start anchor/)
 
       const atStart = new MagicString('abcdefghij')
       atStart.overwrite(0, 5, 'X').move(6, 8, 0)
